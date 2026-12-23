@@ -12,12 +12,7 @@
 
 ### 👨‍💻 About Me
 
-Hello! I'm **Sankarshan**, a software developer pursuing Information Technology at PCCOE Pune. My primary focus is on **Python** and **Machine Learning**, designing end-to-end predictive pipelines, clinical AI screening models, and algorithmic systems.
-
-* 🧠 **Specialization:** Machine Learning pipelines, Clinical Acoustic Speech Biomarkers, NLP & Paraphrase Detection, and Game AI heuristics.
-* 🔬 **Current Focus:** Zero-leakage speaker-independent ML validation, high-dimensional feature engineering, and real-time model inference.
-* 💡 **Core Interests:** Machine Learning, Natural Language Processing, Applied Deep Learning, Computational Algorithms, and Systems Architecture.
-* 💬 **Ask me about:** Python, Scikit-Learn, Machine Learning, NLP, Data Structures & Algorithms, Flask/FastAPI, and Pygame.
+Hello! I'm **Sankarshan**, a software developer pursuing Information Technology at PCCOE Pune.
 
 ---
 
